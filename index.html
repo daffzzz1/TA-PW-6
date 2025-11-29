@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Weather Dashboard</h1>
+
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search city..." autocomplete="off">
+            <div id="suggestions"></div>
+
+            <button id="refreshBtn">Refresh</button>
+            <button id="themeToggle">Dark/Light</button>
+            <button id="unitToggle">°C / °F</button>
+        </div>
+    </header>
+
+    <section id="loading" class="hidden">
+        <img src="assets/loading.gif" width="60">
+    </section>
+
+    <section id="currentWeather">
+        <h2>Current Weather</h2>
+        <div id="currentData"></div>
+    </section>
+
+    <section id="forecast">
+        <h2>5-Day Forecast</h2>
+        <div id="forecastData"></div>
+    </section>
+
+    <section id="favorites">
+        <h2>Favorite Cities</h2>
+        <ul id="favList"></ul>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
